@@ -55,7 +55,8 @@ Xilinx Vivado Simulator (XSim).
 ## Simulation Waveform
 
 The following waveform demonstrates the asynchronous FIFO operation, including write and read transactions, FIFO full and empty conditions, and successful data verification using a self-checking scoreboard.
-![FIFO Scoreboard Waveform](async_fifo_scoreboard_waveform.png)
+![Scoreboard Waveform](async_fifo_scoreboard_waveform.png)
+![FIFO Simulation Waveform](async_fifo_waveform.png)
 
 ## Project Status
 Completed – Asynchronous FIFO RTL design and functional verification with a self-checking SystemVerilog scoreboard.
