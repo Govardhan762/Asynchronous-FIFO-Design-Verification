@@ -44,6 +44,11 @@ Asynchronous-FIFO-Design-Verification/
 - FIFO empty condition
 - Overflow and underflow protection
 - Independent clock operation
+### Self-Checking Scoreboard
+- Implemented a SystemVerilog queue-based scoreboard.
+- Automatically compares expected and actual FIFO read data.
+- Detects data mismatches and reports verification failures.
+- Validates FIFO data integrity and ordering.
 
 ## Simulation Tool
 Xilinx Vivado Simulator (XSim).
